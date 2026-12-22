@@ -52,7 +52,7 @@ Standard plugin folders on other platforms (when using custom builds):
 
 ## Platform status
 
-All plugins in this collection are in beta and can change significantly between releases. Windows x64 is the current prebuilt release target. Prebuilt macOS and Linux binaries are not kept up to date in GitHub releases yet. Source code lives in a separate private repository.
+All plugins in this collection are in beta and can change significantly between releases. Windows x64 is the current prebuilt release target. Prebuilt macOS and Linux binaries are not kept up to date in GitHub releases yet. Source code is available at [alanmarcero/openDucker](https://github.com/alanmarcero/openDucker).
 
 ## License
 
